@@ -69,6 +69,17 @@ const STRINGS = {
     fomo_s_flyers: "Flyers",
     fomo_s_rollup: "Roll-up de próximos festivales",
     fomo_s_sf: "Cartel de festivales de South Florida",
+    fomo_s_flyer27: "Flyer de festivales de South Florida 2027",
+    fomo_s_sbflyer: "Flyer para Instagram",
+    fomo_s_sb1: "Post de lanzamiento de entradas",
+    fomo_s_sb2: "Post: Strawberry Fun",
+    fomo_s_sb3: "Post: Family Fun",
+    fomo_s_sb4: "Post de promoción de entrada anticipada",
+    fomo_s_sb5: "Save the date",
+    fomo_s_onsite: "Cartel de festivales en sitio",
+    bounce_sister: "Empresa hermana de Fomo Festivals",
+    bounce_s_flyer: "Flyer de alquileres",
+    bounce_s_cover: "Portada del carrusel",
     svc_1: "Branding",
     svc_2: "Diseño editorial",
     svc_3: "Contenido digital",
@@ -255,6 +266,17 @@ const STRINGS = {
     fomo_s_flyers: "Flyers",
     fomo_s_rollup: "Upcoming festivals roll-up",
     fomo_s_sf: "South Florida festivals sign",
+    fomo_s_flyer27: "South Florida festivals 2027 flyer",
+    fomo_s_sbflyer: "Instagram flyer",
+    fomo_s_sb1: "Ticket launch post",
+    fomo_s_sb2: "Post: Strawberry Fun",
+    fomo_s_sb3: "Post: Family Fun",
+    fomo_s_sb4: "Advance entry promo post",
+    fomo_s_sb5: "Save the date",
+    fomo_s_onsite: "Festivals sign on site",
+    bounce_sister: "Sister company of Fomo Festivals",
+    bounce_s_flyer: "Rentals flyer",
+    bounce_s_cover: "Carousel cover",
     svc_1: "Branding",
     svc_2: "Editorial design",
     svc_3: "Digital content",
@@ -268,195 +290,4 @@ const STRINGS = {
     fomo_f2: "Visual identity development and Brand Kits",
     fomo_f3: "Social media content design",
     fomo_f4: "Print and digital material design",
-    fomo_f5: "Flyer, banner, poster and signage design",
-    fomo_f6: "AI image generation and editing",
-    fomo_f7: "Design adaptation and resizing",
-    fomo_f8: "File preparation for print and digital media",
-    fomo_f9: "Application and upkeep of brands' visual identity",
-    fomo_f10: "Graphic piece updates and corrections",
-    fomo_f11: "Advertising and promotional campaign design",
-    fomo_f12: "Graphic asset organization and management",
-    fomo_f13: "Creative proposals and visual concepts",
-    exp_1_when: "Oct 2025 — Present",
-    exp_1_title: "Independent Graphic Designer",
-    exp_1_where: "Self-employed",
-    exp_2_when: "Jun 2024 — Oct 2025",
-    exp_2_title: "Graphic Designer",
-    exp_2_where: "Tierra Querida S.A.S.",
-    exp_3_when: "Jul 2024 — Dec 2024",
-    exp_3_title: "Social Communicator",
-    exp_3_where: "Municipality of Rionegro",
-    exp_4_when: "Oct 2022 — Dec 2023",
-    exp_4_title: "Graphic Designer",
-    exp_4_where: "Municipality of Medellín",
-    exp_5_when: "Feb 2022 — Oct 2022",
-    exp_5_title: "Community Manager",
-    exp_5_where: "Calzado Cosmos",
-    exp_6_when: "Jan 2021 — Jul 2021",
-    exp_6_title: "Graphic Design Apprentice",
-    exp_6_where: "Calcetines Crystal",
-    exp_7_when: "Aug 2018 — Dec 2018",
-    exp_7_title: "Social Communicator — Intern",
-    exp_7_where: "Antioquia Governor's Office",
-
-    tools_title: "Tools",
-    tools_desc: "The software I work with every day.",
-
-    port_eyebrow: "Portfolio",
-    port_title: "Projects.",
-    port_desc: "Work organized by client: brand identity, digital content and applications for each company.",
-    port_independent: "Since October 2025 I've worked as an independent graphic designer, developing brand identity, editorial design and strategic communication for companies and small businesses — supporting each brand-building process with visual solutions aligned to their positioning goals.",
-
-    filter_editorial: "Editorial design",
-    tag_identity: "Brand identity",
-    tag_applications: "Corporate applications",
-    tag_social: "Digital content",
-    tag_illustration: "Illustration",
-    tag_redessociales: "Social media",
-
-    client_tierra_desc: "Burger restaurant chain with presence in Colombia. I led the evolution of its visual identity, strengthening consistency and positioning across physical and digital touchpoints: from the brand manual to point-of-sale activations and trade-fair appearances.",
-    tierra_1_title: "Logo and brand manual",
-    tierra_2_title: "Billboards, vehicles and ID badge",
-    tierra_3_title: "New-location content",
-    tierra_4_title: "5th anniversary campaign",
-
-    client_rionegro_desc: "As social communicator I took part in the Marca Ciudad Rionegro communication strategy, strengthening territorial identity and the connection between the local government, residents and community stakeholders. I helped plan and run high-impact city events.",
-    rionegro_1_title: "Event organization and execution",
-    rionegro_2_title: "Institutional event coverage",
-
-    client_alaya_desc: "Riding school. Communication pieces for classes and brand content, plus the service portfolio for its social program: the Godparent Plan.",
-    alaya_1_title: "Social media",
-    alaya_2_title: "Social media",
-    alaya_social_1_title: "Godparent Plan Portfolio",
-
-    client_viora_desc: "Architecture studio. Digital content communicating the design process, brand identity and the five symbols that define its work philosophy.",
-    viora_1_title: "Social media",
-    viora_2_title: "Social media",
-    viora_3_title: "Social media",
-    viora_flipbook_btn: "View interactive flipbook →",
-    viora_flipbook_label: "Brand presentation",
-    viora_flipbook_title: "Viora Arquitectura brand portfolio",
-
-    rpac_title: "Network of Artistic and Cultural Practices",
-    rpac_full_name: "Network of Artistic and Cultural Practices | City of Medellín",
-    client_rpac_desc: "City of Medellín. Identity, corporate applications, digital content, illustration and editorial design for the Nos Mueve la Cultura program.",
-    rpac_1_title: "Visual identity exploration",
-    rpac_2_title: "Notebook, umbrella and merch",
-    rpac_3_title: "Instagram content",
-    rpac_4_title: "Social media graphic pieces",
-    rpac_5_title: "Illustrated series — arrival in Medellín",
-    rpac_6_title: "Tiempos de Imaginar",
-
-    client_unrespiro_desc: "Handmade embroidery workshop. Brand identity, materials and product content.",
-    unrespiro_1_title: "Logo and applications",
-    unrespiro_2_title: "Product and social content",
-
-    client_palacio_desc: "40-year-old restaurant. Commemorative visual line for outdoor advertising.",
-    palacio_1_title: "40th anniversary campaign",
-    palacio_2_title: "Billboard installed on site",
-
-    editorial_1_title: "Annual magazine layout",
-    editorial_2_title: "Annual magazine covers",
-    editorial_3_title: "Interior page layout",
-
-    contact_eyebrow: "Contact",
-    contact_title: "Let's talk about your\nnext project.",
-    contact_desc: "Tell me what you're building. I reply within 1–2 business days.",
-    contact_email_label: "Email",
-    contact_phone_label: "Phone / WhatsApp",
-    contact_location_label: "Location",
-    contact_behance_label: "Behance",
-
-    form_name: "Name",
-    form_email: "Email",
-    form_message: "Tell me about your project",
-    form_submit: "Send message",
-    form_note: "This form opens your email client with the message ready to send.",
-
-    footer_tagline: "Graphic design + strategic communication.",
-    footer_rights: "All rights reserved.",
-  }
-};
-
-function getLang(){
-  return localStorage.getItem('lrc_lang') || 'es';
-}
-
-function applyTranslations(lang){
-  const dict = STRINGS[lang];
-  document.documentElement.setAttribute('lang', lang === 'es' ? 'es' : 'en');
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (dict[key] !== undefined){
-      el.innerHTML = dict[key].replace(/\n/g, '<br>');
-    }
-  });
-  document.querySelectorAll('.lang-toggle button').forEach(btn => {
-    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
-  });
-}
-
-function setLang(lang){
-  localStorage.setItem('lrc_lang', lang);
-  applyTranslations(lang);
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  const lang = getLang();
-  applyTranslations(lang);
-
-  document.querySelectorAll('.lang-toggle button').forEach(btn => {
-    btn.addEventListener('click', () => setLang(btn.getAttribute('data-lang')));
-  });
-
-  const burger = document.querySelector('.burger');
-  const links = document.querySelector('.nav-links');
-  if (burger && links){
-    burger.addEventListener('click', () => links.classList.toggle('open'));
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-  }
-
-  // portfolio carousels: build dots + track active slide on scroll
-  document.querySelectorAll('.carousel-track').forEach(track => {
-    const slides = Array.from(track.children);
-    const dotsWrap = track.closest('.carousel-card')?.querySelector('.carousel-dots');
-    if (!dotsWrap || slides.length < 2) return;
-
-    slides.forEach((slide, i) => {
-      const dot = document.createElement('button');
-      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-      dot.setAttribute('aria-label', `${i + 1} / ${slides.length}`);
-      dot.addEventListener('click', () => {
-        slide.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-      });
-      dotsWrap.appendChild(dot);
-    });
-
-    const dots = Array.from(dotsWrap.children);
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const idx = slides.indexOf(entry.target);
-          dots.forEach((d) => d.classList.remove('active'));
-          if (dots[idx]) dots[idx].classList.add('active');
-        }
-      });
-    }, { root: track, threshold: 0.6 });
-
-    slides.forEach((s) => observer.observe(s));
-  });
-
-  // contact form -> mailto
-  const form = document.querySelector('.contact-form');
-  if (form){
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = form.querySelector('#name').value;
-      const email = form.querySelector('#email').value;
-      const message = form.querySelector('#message').value;
-      const subject = encodeURIComponent(`Proyecto — ${name}`);
-      const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
-      window.location.href = `mailto:laurarosero2@gmail.com?subject=${subject}&body=${body}`;
-    });
-  }
-});
+    fomo_f5:
