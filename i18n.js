@@ -42,9 +42,9 @@ const STRINGS = {
 
     about_eyebrow: "Sobre mí",
     about_title: "Laura Rosero\nChavarriaga",
-    about_p1: "Comunicadora Social y especialista en Diseño Publicitario en Contenidos Digitales, con experiencia en branding, comunicación institucional y contenidos digitales.",
-    about_p2: "He participado en proyectos de comunicación pública, marca ciudad y posicionamiento de marca, integrando estrategia, creatividad y diseño para fortalecer la conexión entre las organizaciones y sus audiencias.",
-    about_p3: "En Fomo Festivals diseño piezas publicitarias, material impreso y digital, flyers, banners, carteles y señalización, además de desarrollar identidad visual y Brand Kits y preparar los archivos para impresión y medios digitales.",
+    about_p1: "Comunicadora Social y especialista en Diseño Publicitario en Contenidos Digitales, con experiencia en comunicación institucional, branding, diseño gráfico y desarrollo de contenidos digitales.",
+    about_p2: "He participado en proyectos de comunicación pública, marca ciudad y posicionamiento de marca, integrando estrategia, creatividad y diseño para construir identidades visuales y fortalecer la comunicación de las organizaciones con sus audiencias.",
+    about_p3: "Cuento con experiencia en el desarrollo de identidades visuales y Brand Kits, diseño de campañas publicitarias y promocionales, creación de piezas gráficas para medios digitales e impresos y gestión de recursos visuales. También incorporo herramientas de inteligencia artificial para la generación y edición de imágenes, como parte de mis procesos creativos.",
     about_location: "📍 Rionegro / Medellín, Colombia",
 
     edu_title: "Educación",
@@ -228,9 +228,9 @@ const STRINGS = {
 
     about_eyebrow: "About me",
     about_title: "Laura Rosero\nChavarriaga",
-    about_p1: "Social Communicator and Advertising Design specialist in Digital Content, with experience in branding, institutional communication and digital content.",
-    about_p2: "I've worked on public communication, city-branding and brand positioning projects, blending strategy, creativity and design to strengthen the connection between organizations and their audiences.",
-    about_p3: "At Fomo Festivals I design advertising pieces, print and digital material, flyers, banners, posters and signage, as well as develop visual identities and Brand Kits and prepare files for print and digital media.",
+    about_p1: "Social Communicator and Advertising Design specialist in Digital Content, with experience in institutional communication, branding, graphic design and digital content development.",
+    about_p2: "I've worked on public communication, city-branding and brand positioning projects, blending strategy, creativity and design to build visual identities and strengthen organizations' communication with their audiences.",
+    about_p3: "I have experience developing visual identities and Brand Kits, designing advertising and promotional campaigns, creating graphic pieces for digital and print media, and managing visual assets. I also use artificial intelligence tools to generate and edit images as part of my creative process.",
     about_location: "📍 Rionegro / Medellín, Colombia",
 
     edu_title: "Education",
